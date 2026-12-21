@@ -1,4 +1,5 @@
-import { profile, featuredWork, experience, skills, projects, education } from './data';
+import { servicePages } from './service-pages';
+import { profile, seo, services, featuredWork, experience, skills, projects, education } from './data';
 
 /**
  * Shared content builders for llms.txt / llms-full.txt (https://llmstxt.org),
@@ -17,7 +18,11 @@ export function buildLlmsIndex(): string {
 
 > ${profile.summary}
 
+${profile.tagline}
+
 - Title: ${profile.title}
+- Availability: ${profile.availability}
+- Roles: ${seo.roles.join(', ')}
 - Location: ${profile.location}
 - Email: ${profile.email}
 - GitHub: ${profile.github}
@@ -27,6 +32,7 @@ export function buildLlmsIndex(): string {
 
 - [Full profile (experience, projects, skills, education)](${siteUrl}/llms-full.txt): complete expanded detail behind this index
 - [Live portfolio site](${siteUrl}/): interactive version with the same content
+${servicePages.map((p) => `- [${p.h1}](${siteUrl}/${p.slug}): ${p.metaDescription}`).join('\n')}
 
 ## Optional
 
@@ -39,11 +45,19 @@ export function buildLlmsFull(): string {
 
 > ${profile.summary}
 
+${profile.tagline}
+
 - Title: ${profile.title}
+- Availability: ${profile.availability}
+- Roles: ${seo.roles.join(', ')}
 - Location: ${profile.location}
 - Email: ${profile.email}
 - GitHub: ${profile.github}
 - LinkedIn: ${profile.linkedin}
+
+## What I Do
+
+${services.map((s) => `- ${s.title}: ${s.description}`).join('\n')}
 
 ## Experience
 

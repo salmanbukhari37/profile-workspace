@@ -1,0 +1,390 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salman Bukhari — Senior Full-Stack Software Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'status-success': '#15803D',
+        'light-primary': '#82510F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9F6927',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#74593C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9B5',
+        'light-on-secondary-container': '#795D40',
+        'light-tertiary': '#0E6384',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFF8F4',
+        'light-on-background': '#201B15',
+        'light-surface': '#FFF8F4',
+        'light-surface-dim': '#E3D8CF',
+        'light-surface-bright': '#FFF8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FEF1E9',
+        'light-surface-container': '#F8ECE3',
+        'light-surface-container-high': '#F2E6DD',
+        'light-surface-container-highest': '#ECE0D8',
+        'light-on-surface': '#201B15',
+        'light-surface-variant': '#F2DFCF',
+        'light-on-surface-variant': '#514539',
+        'light-outline': '#837467',
+        'light-outline-variant': '#D5C3B4',
+        'light-inverse-surface': '#362F2A',
+        'light-inverse-on-surface': '#FBEFE6',
+        'dark-primary': '#FCB970',
+        'dark-on-primary': '#482900',
+        'dark-primary-container': '#BF8541',
+        'dark-on-primary-container': '#311A00',
+        'dark-secondary': '#E4C09D',
+        'dark-on-secondary': '#422C13',
+        'dark-secondary-container': '#5B4227',
+        'dark-on-secondary-container': '#D1AF8D',
+        'dark-tertiary': '#8CCFF4',
+        'dark-on-tertiary': '#003549',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#17120E',
+        'dark-on-background': '#ECE0D8',
+        'dark-surface': '#17120E',
+        'dark-surface-dim': '#17120E',
+        'dark-surface-bright': '#3F3832',
+        'dark-surface-container-lowest': '#120D09',
+        'dark-surface-container-low': '#201B15',
+        'dark-surface-container': '#241F19',
+        'dark-surface-container-high': '#2F2923',
+        'dark-surface-container-highest': '#3A342E',
+        'dark-on-surface': '#ECE0D8',
+        'dark-surface-variant': '#514539',
+        'dark-on-surface-variant': '#D5C3B4',
+        'dark-outline': '#9E8E80',
+        'dark-outline-variant': '#514539',
+        'dark-inverse-surface': '#ECE0D8',
+        'dark-inverse-on-surface': '#362F2A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Merriweather Sans"', 'sans-serif'],
+        'body': ['"Merriweather Sans"', 'sans-serif'],
+        'label': ['"Merriweather Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .bg-subtle-grid {
+      background-image:
+        linear-gradient(to right, rgba(131, 116, 103, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(131, 116, 103, 0.06) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Left Profile & Navigation Sidebar -->
+    <aside class="w-full lg:w-[300px] lg:shrink-0 bg-light-surface-container-lowest border-b lg:border-b-0 lg:border-r border-light-outline-variant/60 px-gutter-lg py-gutter-lg flex flex-col gap-gutter-md lg:min-h-[1024px] lg:sticky lg:top-0" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+
+      <!-- Compact Square Portrait & Identity -->
+      <div class="flex flex-col gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTdhQ1t74Z1CKADoCHlNfY6FgRiSoXczHjwRGSlAXnMcz_vgSXt3_vPWv3004Ft8QOQEU5r4L7QXol_cN4OhDoaU_ftad-l3fzS81YGgSIglu7AOCVQU5nJ2Ke12_1w_yEbgjA5uXd5zVD6MWCajNC6Z6hpuFj-whmguWSz1RMSa-IDdmYPh1ggaxk1T5jtLjs5XdhihE40n_Fao8ukKiV9ibqRTVCXZEJj6rrL2xriJCioSS1o6iQFw" alt="Salman Bukhari, Senior Full-Stack Software Engineer" class="w-36 h-36 object-cover rounded-lg shadow-sm border border-light-outline-variant/40">
+
+        <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+          <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Portfolio</span>
+          <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Salman Bukhari</h1>
+          <p class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Senior Full-Stack Software Engineer</p>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">React · Next.js · Node.js · TypeScript</p>
+        </div>
+
+        <!-- Availability Status & Location -->
+        <div class="flex flex-col items-start gap-gutter-sm pt-gutter-xs">
+          <!-- COMPONENT: badge-status -->
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">
+            <span class="w-2 h-2 rounded-full bg-status-success shrink-0" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm">Open to freelance work</span>
+          </span>
+
+          <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[16px] shrink-0" aria-hidden="true">location_on</span>
+            <span class="font-body text-body-md" data-design-text-token="body-md">Islamabad, Pakistan</span>
+          </div>
+        </div>
+
+        <!-- Compact Social & Direct Contact Icons -->
+        <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+          <!-- COMPONENT: button-icon -->
+          <a href="#github" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="GitHub profile" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+          </a>
+          <a href="#linkedin" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="LinkedIn profile" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+            </svg>
+          </a>
+          <a href="mailto:salman@example.com" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Send email" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+          </a>
+          <a href="#whatsapp" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Message on WhatsApp" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+          </a>
+        </div>
+      </div>
+
+      <hr class="border-light-outline-variant/50">
+
+      <!-- Section Navigation (All 8 items visible above the fold) -->
+      <!-- COMPONENT: list-interactive -->
+      <nav aria-label="Portfolio sections">
+        <ul id="sidebar-nav" data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex flex-row flex-wrap lg:flex-col gap-1">
+          <li>
+            <a href="#about" class="nav-link block px-3 py-1.5 rounded-md text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-md">About</span>
+            </a>
+          </li>
+          <li>
+            <a href="#what-i-do" class="nav-link block px-3 py-1.5 rounded-md text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-md">What I Do</span>
+            </a>
+          </li>
+          <li>
+            <a href="#hire-me" aria-current="page" class="nav-link block px-3 py-1.5 rounded-md bg-light-surface-container-low text-light-primary font-label text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Hire Me</span>
+            </a>
+          </li>
+          <li>
+            <a href="#experience" class="nav-link block px-3 py-1.5 rounded-md text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Experience</span>
+            </a>
+          </li>
+          <li>
+            <a href="#work" class="nav-link block px-3 py-1.5 rounded-md text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Work</span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects" class="nav-link block px-3 py-1.5 rounded-md text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="#skills" class="nav-link block px-3 py-1.5 rounded-md text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Skills</span>
+            </a>
+          </li>
+          <li>
+            <a href="#education" class="nav-link block px-3 py-1.5 rounded-md text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Education</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content Column -->
+    <main class="flex-1 bg-subtle-grid px-gutter-md sm:px-gutter-xl lg:px-section py-gutter-xl flex justify-center">
+      <div class="w-full max-w-3xl flex flex-col gap-section">
+
+        <!-- Section 02: Hire Me -->
+        <section id="hire-me" class="flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <span class="font-display text-display-lg-mobile lg:text-display-lg text-light-secondary tabular-nums shrink-0" data-design-text-token="display-lg">02</span>
+            <div class="h-8 w-px bg-light-outline-variant shrink-0" aria-hidden="true"></div>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Hire a Freelance Developer in Islamabad</h2>
+          </div>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Looking for an experienced freelancer? I build React and Next.js frontends, Node.js and NestJS backends, APIs, and developer portals for startups, agencies, and businesses in Islamabad, Rawalpindi, and worldwide.
+              </p>
+
+              <!-- Scannable Value Highlights -->
+              <!-- COMPONENT: list-leading-icon -->
+              <ul data-component-id="list-leading-icon" data-component-type="list" data-component-variant="with-leading-icon" class="flex flex-col gap-gutter-sm">
+                <li class="flex items-center gap-gutter-sm text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Written project plans and clear weekly milestones</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Direct, transparent communication from kickoff to launch</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Clean, maintainable code you own outright</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- High-Contrast Primary CTA + Secondary Outline CTA -->
+            <footer class="flex flex-wrap items-center gap-gutter-md">
+              <!-- COMPONENT: button-primary -->
+              <a href="mailto:salman@example.com?subject=Project%20Inquiry" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Email about your project</span>
+              </a>
+
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#whatsapp" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+              </a>
+            </footer>
+
+            <hr class="border-light-outline-variant/50">
+
+            <!-- Services List (Clean vertical rows, non-wrapping right-aligned arrows) -->
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Services</span>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <!-- COMPONENT: card-interactive -->
+                <a href="#service-freelance" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-gutter-md px-gutter-md py-3 rounded-md border border-light-outline-variant/60 bg-light-surface-container-low/50 hover:bg-light-surface-container-low hover:border-light-primary/40 transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Freelance Software Developer in Islamabad</span>
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a href="#service-nodejs" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-gutter-md px-gutter-md py-3 rounded-md border border-light-outline-variant/60 bg-light-surface-container-low/50 hover:bg-light-surface-container-low hover:border-light-primary/40 transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Node.js Developer in Islamabad</span>
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a href="#service-frontend" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-gutter-md px-gutter-md py-3 rounded-md border border-light-outline-variant/60 bg-light-surface-container-low/50 hover:bg-light-surface-container-low hover:border-light-primary/40 transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Frontend Developer in Islamabad — React &amp; Next.js</span>
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Section 03: Experience -->
+        <section id="experience" class="flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <span class="font-display text-display-lg-mobile lg:text-display-lg text-light-secondary tabular-nums shrink-0" data-design-text-token="display-lg">03</span>
+            <div class="h-8 w-px bg-light-outline-variant shrink-0" aria-hidden="true"></div>
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Experience</h2>
+          </div>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+            <header class="flex flex-col sm:flex-row sm:items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Senior Software Engineer</h3>
+                <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0" aria-hidden="true">work</span>
+                  <p class="font-body text-body-md" data-design-text-token="body-md">
+                    <span class="text-light-primary font-semibold">APIMatic</span> · Islamabad, Pakistan · Hybrid
+                  </p>
+                </div>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant rounded-sm px-gutter-sm py-gutter-xs tabular-nums self-start shrink-0" data-design-text-token="label-sm">Feb 2025 – Present</span>
+            </header>
+
+            <ul class="flex flex-col gap-gutter-sm list-disc pl-5 text-light-on-surface-variant font-body text-body-md">
+              <li class="text-pretty">
+                <span data-design-text-token="body-md">Developed enterprise developer-platform features with React, Next.js, TypeScript, Node.js, and NestJS, including secure REST APIs and interactive documentation portals.</span>
+              </li>
+              <li class="text-pretty">
+                <span data-design-text-token="body-md">Architected automated SDK generation workflows and MDX-driven developer guides used by API teams worldwide.</span>
+              </li>
+            </ul>
+          </article>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const links = document.querySelectorAll('#sidebar-nav .nav-link');
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          links.forEach(function (item) {
+            item.removeAttribute('aria-current');
+            item.classList.remove('bg-light-surface-container-low', 'text-light-primary');
+            item.classList.add('text-light-on-surface-variant');
+          });
+          link.setAttribute('aria-current', 'page');
+          link.classList.remove('text-light-on-surface-variant');
+          link.classList.add('bg-light-surface-container-low', 'text-light-primary');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -28,6 +28,16 @@
         "cwd": "packages/profile"
       },
       "configurations": {}
+    },
+    "generate-assets": {
+      "executor": "nx:run-commands",
+      "dependsOn": [
+        "build"
+      ],
+      "options": {
+        "command": "node scripts/cv-pdf.mjs",
+        "cwd": "packages/profile"
+      }
     }
   }
 }

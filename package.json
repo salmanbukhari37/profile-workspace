@@ -3,7 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build:profile": "nx run profile:build"
+    "build:profile": "nx run profile:build",
+    "cv:pdf": "nx run profile:generate-assets --skip-nx-cache"
   },
   "devDependencies": {
     "@nx/js": "22.4.0",
