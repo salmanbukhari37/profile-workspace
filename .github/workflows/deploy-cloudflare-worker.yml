@@ -5,7 +5,7 @@
 #   CLOUDFLARE_ACCOUNT_ID — Workers & Pages overview → Account ID in the sidebar.
 #
 # Optional (same names as packages/profile/.env.example):
-#   NEXT_PUBLIC_GTM_ID, NEXT_PUBLIC_CLARITY_ID
+#   NEXT_PUBLIC_GA_ID (GA4 Measurement ID, G-XXXXXXXXXX), NEXT_PUBLIC_CLARITY_ID, NEXT_PUBLIC_GTM_ID
 #
 # Worker name is defined in packages/profile/wrangler.toml (`name = "profile"`).
 #
@@ -51,6 +51,7 @@ jobs:
         env:
           NEXT_PUBLIC_GTM_ID: ${{ secrets.NEXT_PUBLIC_GTM_ID }}
           NEXT_PUBLIC_CLARITY_ID: ${{ secrets.NEXT_PUBLIC_CLARITY_ID }}
+          NEXT_PUBLIC_GA_ID: ${{ secrets.NEXT_PUBLIC_GA_ID }}
 
       - name: Deploy Worker (static assets)
         id: deploy

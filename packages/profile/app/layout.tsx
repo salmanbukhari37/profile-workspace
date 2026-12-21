@@ -4,6 +4,9 @@ import { servicePages } from './service-pages';
 import { Crimson_Pro, Merriweather_Sans, Spline_Sans_Mono } from 'next/font/google';
 
 import { ClarityScript } from '../components/ClarityScript';
+import { GoogleAnalytics } from '../components/GoogleAnalytics';
+import { GTMScript } from '../components/GTMScript';
+import { LeadTracking } from '../components/LeadTracking';
 import './globals.css';
 
 
@@ -185,12 +188,21 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const clarityId = process.env.NEXT_PUBLIC_CLARITY_ID;
+  // The GTM container ID is public (it ships in every page), so it has a built-in default.
+  // Production builds only, so `next dev` traffic never reaches analytics.
+  const gtmId =
+    process.env.NEXT_PUBLIC_GTM_ID || (process.env.NODE_ENV === 'production' ? 'GTM-M2SD6STN' : undefined);
+  // Direct GA4 is the fallback for a setup without GTM; with GTM, GA4 lives inside the container.
+  const gaId = gtmId ? undefined : process.env.NEXT_PUBLIC_GA_ID;
 
   return (
     <html lang="en" className={`${crimson.variable} ${merriweather.variable} ${splineMono.variable}`}>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <GTMScript gtmId={gtmId} />
         <ClarityScript clarityId={clarityId} />
+        <GoogleAnalytics measurementId={gaId} />
+        {gtmId || gaId ? <LeadTracking mode={gtmId ? 'gtm' : 'gtag'} /> : null}
         {children}
       </body>
     </html>
