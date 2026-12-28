@@ -179,8 +179,8 @@ export const experience = [
     location: '',
     period: 'Aug 2018 – Sep 2019',
     highlights: [
-      'Planned and developed scalable, extensible systems to support growing businesses.',
-      'Gathered client requirements and translated them into product stories and actionable engineering tasks.',
+      'Built extensible systems for growing businesses.',
+      'Gathered client requirements and turned them into product stories and engineering tasks.',
     ],
   },
   {
@@ -190,8 +190,7 @@ export const experience = [
     location: 'Peshawar, Pakistan',
     period: 'Oct 2016 – Jan 2018',
     highlights: [
-      'Reviewed websites and content for accuracy, functionality, and consistency.',
-      'Designed websites and web applications to support organizations’ online presence.',
+      'Designed websites and web applications, and reviewed content for accuracy and consistency.',
     ],
   },
   {
@@ -201,8 +200,7 @@ export const experience = [
     location: '',
     period: 'Mar 2015 – Oct 2016',
     highlights: [
-      'Redesigned websites to improve navigation and visual presentation.',
-      'Evaluated existing technical issues and proposed cost-conscious improvements.',
+      'Redesigned websites to improve navigation, diagnosed technical issues and proposed low-cost fixes.',
     ],
   },
 ];
