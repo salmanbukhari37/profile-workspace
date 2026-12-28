@@ -246,6 +246,7 @@ export const skills = {
     'Retrieval over documentation',
     'AI-assisted development workflows',
   ],
+  Testing: ['Jest', 'Cypress'],
 };
 
 export const projects = [
