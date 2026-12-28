@@ -162,7 +162,7 @@ export const experience = [
   },
   {
     role: 'Senior Full-Stack Developer',
-    company: 'Renegade Group of Furniture',
+    company: 'Renegade Furniture Group',
     type: 'Remote',
     location: 'Islamabad, Pakistan',
     period: 'Oct 2019 – Apr 2023',
