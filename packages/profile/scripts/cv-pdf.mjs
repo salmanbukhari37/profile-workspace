@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 /**
- * Regenerates two static assets from the built site (`out/`), using headless Chrome so they
- * match the real fonts and design:
- *   - public/salman-bukhari-cv.pdf  ← /cv   (A4 PDF)
- *   - public/og-image.png           ← /og   (1200×630 social-share card)
+ * Regenerates the social-share card from the built site (`out/`), using headless Chrome so it
+ * matches the real fonts and design:
+ *   - public/og-image.png  ← /og  (1200×630)
+ *
+ * It does not touch public/salman-bukhari-cv.pdf: that CV is exported by hand and copied in.
  *
  * Usage (from the repo root):  pnpm cv:pdf   (= nx build, then this script)
- * Run it after changing data.ts, then commit the two files; deploys ship them from public/.
+ * Run it after changing data.ts, then commit the image; deploys ship it from public/.
  * Set CHROME_PATH if Chrome/Edge is not in a standard location.
  */
 import { createServer } from 'node:http';
@@ -34,7 +35,7 @@ const CHROME_CANDIDATES = [
 
 const chrome = CHROME_CANDIDATES.find((p) => existsSync(p));
 if (!chrome) throw new Error('Chrome/Edge not found — set CHROME_PATH.');
-if (!existsSync(join(outDir, 'cv.html'))) throw new Error('out/cv.html missing — run the build first.');
+if (!existsSync(join(outDir, 'og.html'))) throw new Error('out/og.html missing — run the build first.');
 
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -88,10 +89,6 @@ const run = (args) =>
   );
 
 try {
-  const pdf = join(publicDir, 'salman-bukhari-cv.pdf');
-  await run(['--no-pdf-header-footer', '--print-to-pdf-no-header', `--print-to-pdf=${pdf}`, `${base}/cv`]);
-  console.log('✓', pdf);
-
   const png = join(publicDir, 'og-image.png');
   await run(['--window-size=1200,630', '--force-device-scale-factor=1', `--screenshot=${png}`, `${base}/og`]);
   console.log('✓', png);

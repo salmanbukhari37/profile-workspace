@@ -14,8 +14,8 @@ import {
 import { DownloadIcon, buttonPrimary, buttonSecondary } from '../../components/ui';
 
 /**
- * Printable CV (A4). Source for `public/salman-bukhari-cv.pdf` — regenerate the PDF with
- * `pnpm cv:pdf` after changing data.ts. Not indexed: it repeats the homepage content.
+ * Printable CV (A4), built from data.ts. The download button serves the separate, hand-exported
+ * `public/salman-bukhari-cv.pdf`. Not indexed: it repeats the homepage content.
  */
 export const dynamic = 'force-static';
 

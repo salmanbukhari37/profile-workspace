@@ -17,15 +17,15 @@ export const profile = {
   photoSrc: '/profile-320.jpg',
   /** Larger copy for structured data / previews. */
   photoLargeSrc: '/profile-640.jpg',
-  /** Generated from /cv by `pnpm cv:pdf` (see packages/profile/scripts/cv-pdf.mjs). */
+  /** The CV exported by hand into `public/`; no script generates it. Keep the file name, it is linked externally. */
   cvPdf: '/salman-bukhari-cv.pdf',
   summary:
-    'Senior Full-Stack Software Engineer with 11+ years of experience building enterprise web applications and developer platforms. Strong in React, Next.js, TypeScript, Node.js, NestJS, PHP, REST APIs, application architecture, security, and CI/CD. Experienced in AI-assisted developer tooling, technical documentation platforms, and scalable backend services.',
+    'Full-stack engineer with 11+ years of experience, strongest in React, Next.js and TypeScript, with Node.js and NestJS on the backend. I lead a team of four on APIMatic’s developer portal platform and have delivered portals for PayPal, Verizon, Worldpay and Shell. My recent work includes an AI assistant that answers developers’ questions from API documentation.',
   /** Hero headline: the value, not the job title (the title is already in the sidebar). */
   heroHeadline: 'I build fast, secure web apps with React, Next.js and Node.js.',
   /** Single hero paragraph — keeps the search keywords without repeating the summary. */
   heroIntro:
-    'Software developer based in Islamabad, Pakistan, with 11+ years as a frontend and Node.js developer — shipping enterprise web applications, APIs and developer platforms in TypeScript for teams worldwide.',
+    'Software developer based in Islamabad, Pakistan, with 11+ years of experience as a frontend and Node.js developer, strongest in React, Next.js and TypeScript. I lead a team of four on APIMatic’s developer portal platform, and my recent work includes an AI assistant that answers developers’ questions from API documentation.',
   /** Short, keyword-focused line (used by service pages / llms.txt). */
   tagline:
     'Software developer, frontend developer and Node.js developer based in Islamabad, Pakistan — building fast, secure JavaScript & TypeScript applications with React, Next.js and NestJS.',
@@ -139,11 +139,13 @@ export const experience = [
     location: 'Islamabad, Pakistan',
     period: 'Feb 2025 – Present',
     highlights: [
-      'Developed enterprise developer-platform features with React, Next.js, TypeScript, Node.js, and NestJS, including secure REST APIs, authentication, and reusable services.',
-      'Improved portal interfaces, SDK overview pages, and interactive API playground functionality.',
-      'Integrated Mixpanel analytics to track page views and navigation interactions across developer portals.',
-      'Built configurable frontend components for enterprise branding and documentation needs.',
-      'Resolved static-site-generation blockers and collaborated with engineering, design, and QA teams to ship portal features.',
+      'Lead a team of four on the developer portal platform: set architecture direction, review code and mentor team members.',
+      'Delivered developer portals for PayPal, Verizon, Worldpay and Shell, using configurable React components that adapt to each client’s branding and documentation.',
+      'Led the integration of an AI assistant that helps developers explore API documentation, using PostgreSQL and pgvector to retrieve the relevant pages.',
+      'Led the migration from Markdown to MDX, and the feature that lets customers add their own React components to their portals.',
+      'Worked on the interactive API console that lets developers test requests directly from the documentation.',
+      'Built secure REST APIs, authentication and reusable services with Node.js and NestJS.',
+      'Added Mixpanel analytics for page views and navigation, and resolved static site generation blockers.',
     ],
   },
   {
@@ -153,20 +155,21 @@ export const experience = [
     location: 'Islamabad, Pakistan',
     period: 'Apr 2023 – Feb 2025',
     highlights: [
-      'Led full-stack feature delivery, connecting frontend interfaces with backend systems to support ERP workflows and user experience.',
-      'Designed scalable, extensible application architecture to reduce technical debt and improve maintainability as business needs evolved.',
-      'Delivered application improvements while balancing performance, budget, and compliance requirements.',
+      'Built the payroll management features of the ERP, working across the crew accounts and accounting modules.',
+      'Led full-stack feature delivery, connecting frontend interfaces with backend systems.',
+      'Designed extensible application architecture to reduce technical debt and make the product easier to maintain.',
     ],
   },
   {
     role: 'Senior Full-Stack Developer',
-    company: 'Renegade Group of Furniture',
-    type: '',
-    location: '',
+    company: 'Renegade Furniture Group',
+    type: 'Remote',
+    location: 'Islamabad, Pakistan',
     period: 'Oct 2019 – Apr 2023',
     highlights: [
-      'Delivered full-stack development work under tight deadlines, using structured problem-solving to evaluate implementation options and resolve issues.',
-      'Adapted to changing technical requirements and adopted new skills and tools to support delivery.',
+      'Built a quote management system (QMS) for the company’s e-commerce business, on both the frontend and the backend.',
+      'Worked across the MERN stack: React single-page apps, and REST APIs with Node.js, Express and MongoDB.',
+      'Split frontend code into separately versioned packages, in a micro-frontend approach, and published them to a Verdaccio registry.',
     ],
   },
   {
@@ -174,7 +177,7 @@ export const experience = [
     company: 'MicroAgility',
     type: '',
     location: '',
-    period: 'Aug 2018 – Oct 2019',
+    period: 'Aug 2018 – Sep 2019',
     highlights: [
       'Planned and developed scalable, extensible systems to support growing businesses.',
       'Gathered client requirements and translated them into product stories and actionable engineering tasks.',
@@ -205,7 +208,7 @@ export const experience = [
 ];
 
 export const skills = {
-  Frontend: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Babel'],
+  Frontend: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Redux', 'Zustand', 'Micro-frontends', 'Babel'],
   'Backend & APIs': [
     'Node.js',
     'NestJS',
@@ -213,10 +216,12 @@ export const skills = {
     'PHP',
     'REST APIs',
     'Authentication',
+    'Prisma',
     'Application security',
   ],
   'Databases & Messaging': [
     'PostgreSQL',
+    'pgvector',
     'MySQL',
     'MongoDB',
     'SQL Server',
@@ -231,6 +236,7 @@ export const skills = {
     'Docker',
     'CI/CD',
     'GitHub Actions',
+    'Verdaccio (private npm registry)',
     'JSON Schema',
     'MDX',
     'CLI tooling',
@@ -239,6 +245,7 @@ export const skills = {
     'Claude',
     'Cursor',
     'Model Context Protocol (MCP)',
+    'Retrieval over documentation',
     'AI-assisted development workflows',
   ],
 };
