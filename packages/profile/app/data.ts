@@ -118,7 +118,7 @@ export const featuredWork = [
     org: 'PayPal',
     description:
       'Delivered developer portal work tailored to PayPal’s enterprise functionality and brand requirements.',
-    link: 'https://developer.paypal.com/serversdk/java/getting-started/how-to-get-started',
+    link: 'https://developer.paypal.com/serversdk/',
     tags: ['Developer portals', 'Enterprise delivery'],
   },
   {
